@@ -1,5 +1,10 @@
-# project
+# Campus Notice Board
 
-my project
+A small notice board API for campus clubs.
 
-run it with python app.py
+## Setup
+
+Install Node.js, clone this repository, and run:
+
+```bash
+npm install
